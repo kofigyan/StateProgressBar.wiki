@@ -1,0 +1,1 @@
+You can set state line to animate from previous state to current state. Additionally you can set the animation duration and animation start delay time.
