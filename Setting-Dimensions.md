@@ -56,3 +56,57 @@ You can change the dimension of the state , state number , state line and state 
 
  ```
 
+##  State Line Size(Line Thickness) : 
+   
+### XML  
+   * spb_stateLineThickness
+
+   Example :
+     
+  ```
+   <com.kofigyan.stateprogressbar.StateProgressBar
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content"
+       app:spb_stateLineThickness="10dp"/> 
+  ```  
+
+### JAVA
+   * setStateLineThickness(float)
+
+   Example :
+ ```
+ ........................... 
+ ...........................
+
+ StateProgressBar stateProgressBar = (StateProgressBar) findViewById(R.id.your_state_progress_bar_id);
+ stateProgressBar.setStateLineThickness(10f);
+
+ ```
+
+
+##  State Description Size : 
+   
+### XML  
+   * spb_stateDescriptionSize
+
+   Example :
+     
+  ```
+  <com.kofigyan.stateprogressbar.StateProgressBar
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content"
+       app:spb_stateDescriptionSize="20sp"/> 
+  ```  
+
+### JAVA
+   * setStateDescriptionSize(float)
+
+   Example :
+ ```
+ ........................... 
+ ...........................
+
+ StateProgressBar stateProgressBar = (StateProgressBar) findViewById(R.id.your_state_progress_bar_id);
+ stateProgressBar.setStateDescriptionSize(18f);
+
+ ```
