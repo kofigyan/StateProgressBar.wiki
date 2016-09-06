@@ -1,1 +1,29 @@
-You can set state line to animate from previous state to current state. Additionally you can set the animation duration and animation start delay time.
+You can set state line to animate from previous state to current state. Additionally you can set the animation duration and animation start delay time.  
+
+
+##  Animate to Current State : 
+   
+### XML  
+   * spb_animateToCurrentProgressState
+
+   Example :
+     
+  ```
+  <com.kofigyan.stateprogressbar.StateProgressBar
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content"
+       app:spb_animateToCurrentProgressState="true"/> 
+  ```  
+
+### JAVA
+   * enableAnimationToCurrentState(boolean)
+
+   Example :
+ ```
+ ........................... 
+ ...........................
+
+ StateProgressBar stateProgressBar = (StateProgressBar) findViewById(R.id.your_state_progress_bar_id);
+ stateProgressBar.enableAnimationToCurrentState(true);
+
+ ```
