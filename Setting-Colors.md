@@ -1,9 +1,9 @@
   Set colors for state background , state foreground , state number background , state number foreground , state decription color , current state description color.
   
- * ## State Background Color : 
+ ## State Background Color : 
       
-    ### XML  
-    * spb_stateBackgroundColor
+     ### XML  
+      * spb_stateBackgroundColor
 
      Example :
      
