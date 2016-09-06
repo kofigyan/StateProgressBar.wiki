@@ -17,8 +17,7 @@
    * setBackgroundColor(int)
 
    Example :
-
- ` 
+ `
    _ _ _ _ _ _ _ _ _ _ _ _ _ _    
    _ _ _ _ _ _ _ _ _ _ _ _ _ _
 
