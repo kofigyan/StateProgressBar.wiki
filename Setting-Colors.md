@@ -1,19 +1,20 @@
   Set colors for state background , state foreground , state number background , state number foreground , state decription color , current state description color.
   
  
-  ## State Background Color : 
-      
-   ### XML  
+  
+##  State Background Color : 
+   
+### XML  
    * spb_stateBackgroundColor
 
-     Example :
+   Example :
      
-     ```
-      <com.kofigyan.stateprogressbar.StateProgressBar                                                                    
+  ```
+   <com.kofigyan.stateprogressbar.StateProgressBar                                                                    
        android:layout_width="wrap_content"                                                                                 
        android:layout_height="wrap_content"                                                                                
        app:spb_stateBackgroundColor="#BDBDBD"/>
-     ```  
+  ```  
 
   ### JAVA
    * setBackgroundColor(int)
@@ -31,7 +32,7 @@
 
   ## State Foreground Color : 
       
-   ### XML  
+  ### XML  
    * spb_stateForegroundColor
 
      Example :
@@ -42,7 +43,7 @@
        app:spb_stateForegroundColor="#009688"/>  
    ```
 
-   ### JAVA
+  ### JAVA
    * setForegroundColor(int)
 
    Example :
@@ -58,10 +59,10 @@
 
 
 
-  ## State Number Background Color : 
+   ## State Number Background Color : 
       
-    ###  XML  
-    * spb_stateNumberBackgroundColor
+   ###  XML  
+   * spb_stateNumberBackgroundColor
 
      Example :
      ```
@@ -71,7 +72,7 @@
        app:spb_stateNumberBackgroundColor="#808080"/>  
      ```
    
-    ### JAVA
+   ### JAVA
    * setStateNumberBackgroundColor(int)
 
    Example :
@@ -83,10 +84,10 @@
    stateProgressBar.setStateNumberBackgroundColor(ContextCompat.getColor(this, android.R.color.background_dark));
   ```
 
-  ## State Number Foreground Color : 
+   ## State Number Foreground Color : 
       
-  ### XML  
-    * spb_stateNumberForegroundColor
+   ### XML  
+   * spb_stateNumberForegroundColor
 
      Example :
   ```   
@@ -95,7 +96,7 @@
        android:layout_height="wrap_content"
        app:spb_stateNumberForegroundColor="#eeeeee"/>  
   ```
-  ### JAVA
+   ### JAVA
    * setStateNumberForegroundColor(int)
 
    Example :
@@ -110,7 +111,7 @@
   ```
 
 
-  ## State Description Color : 
+   ## State Description Color : 
       
    ### XML  
     * spb_stateDescriptionColor
@@ -135,7 +136,7 @@
    stateProgressBar.setStateDescriptionColor(ContextCompat.getColor(this, R.color.description_background_color));
   ```
 
-  ## Current State Description Color : 
+   ## Current State Description Color : 
       
    ### XML  
     * spb_currentStateDescriptionColor
