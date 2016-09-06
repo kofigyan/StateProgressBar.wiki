@@ -27,3 +27,32 @@ You can set state line to animate from previous state to current state. Addition
  stateProgressBar.enableAnimationToCurrentState(true);
 
  ```
+
+##  Animation Duration Time : 
+   
+### XML  
+   * spb_animationDuration
+
+   Example :
+     
+  ```
+<com.kofigyan.stateprogressbar.StateProgressBar
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content"
+       app:spb_animationDuration="2000"/> 
+  ```  
+
+### JAVA
+   * setAnimationDuration(int)
+
+   Example :
+ ```
+ ........................... 
+ ...........................
+
+ StateProgressBar stateProgressBar = (StateProgressBar) findViewById(R.id.your_state_progress_bar_id);
+ stateProgressBar.setAnimationDuration(3000);
+
+ ```
+
+
