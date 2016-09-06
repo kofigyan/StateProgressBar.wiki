@@ -1,5 +1,4 @@
-**SETTING COLORS** 
-     Set colors for state background , state foreground , state number background , state number foreground , state decription color , current state description color.
+  Set colors for state background , state foreground , state number background , state number foreground , state decription color , current state description color.
   
  * State Background Color : 
       
@@ -7,8 +6,8 @@
     * spb_stateBackgroundColor
 
      Example :
-     `
-     <com.kofigyan.stateprogressbar.StateProgressBar
+     
+     `<com.kofigyan.stateprogressbar.StateProgressBar
        android:layout_width="wrap_content"
        android:layout_height="wrap_content"
        app:spb_stateBackgroundColor="#BDBDBD"/>
