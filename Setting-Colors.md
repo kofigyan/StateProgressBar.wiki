@@ -2,7 +2,7 @@
   
  * State Background Color : 
       
-       XML  
+    ### XML  
     * spb_stateBackgroundColor
 
      Example :
@@ -13,12 +13,12 @@
        app:spb_stateBackgroundColor="#BDBDBD"/>
      `  
 
-      JAVA
+    ### JAVA
    * setBackgroundColor(int)
 
    Example :
-`
-   _ _ _ _ _ _ _ _ _ _ _ _ _ _    
+
+ `   _ _ _ _ _ _ _ _ _ _ _ _ _ _    
    _ _ _ _ _ _ _ _ _ _ _ _ _ _
 
    StateProgressBar stateProgressBar = (StateProgressBar) findViewById(R.id.your_state_progress_bar_id);
