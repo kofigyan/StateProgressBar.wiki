@@ -4,4 +4,60 @@
       1 ≤ maximum state number ≤ 4  and  
       current state number ≤ maximum state number
 
-NB// Throws IllegalStateException if current state number > maximum state number
+NB// Throws IllegalStateException if current state number > maximum state number  
+
+
+##  Maximum State Number : 
+   
+### XML  
+   * spb_maxStateNumber
+
+   Example :
+     
+  ```
+   <com.kofigyan.stateprogressbar.StateProgressBar
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content"
+       app:spb_maxStateNumber="four"/> 
+  ```  
+
+### JAVA
+   * setMaxStateNumber(StateNumber)
+
+   Example :
+ ```
+ ........................... 
+ ...........................
+
+ StateProgressBar stateProgressBar = (StateProgressBar) findViewById(R.id.your_state_progress_bar_id);
+ stateProgressBar.setMaxStateNumber(StateNumber.FOUR);
+
+ ```
+
+
+##  Current State Number : 
+   
+### XML  
+   * spb_currentStateNumber
+
+   Example :
+     
+  ```
+   <com.kofigyan.stateprogressbar.StateProgressBar
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content"
+       app:spb_currentStateNumber="one"/> 
+  ```  
+
+### JAVA
+   * setCurrentStateNumber(StateNumber)
+
+   Example :
+ ```
+ ........................... 
+ ...........................
+
+ StateProgressBar stateProgressBar = (StateProgressBar) findViewById(R.id.your_state_progress_bar_id);
+ stateProgressBar.setCurrentStateNumber(StateNumber.ONE);
+
+ ```
