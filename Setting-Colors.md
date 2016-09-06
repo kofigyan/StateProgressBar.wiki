@@ -59,7 +59,7 @@
 
  * ## State Number Background Color : 
       
-    ###  XML  
+   ###  XML  
     * spb_stateNumberBackgroundColor
 
      Example :
@@ -69,7 +69,7 @@
        android:layout_height="wrap_content"
        app:spb_stateNumberBackgroundColor="#808080"/>  
      ```
-     ### JAVA
+   ### JAVA
    * setStateNumberBackgroundColor(int)
 
    Example :
