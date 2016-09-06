@@ -1,0 +1,1 @@
+You can increase or decrease the space between the state description and the state progressbar.
