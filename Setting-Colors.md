@@ -1,6 +1,6 @@
   Set colors for state background , state foreground , state number background , state number foreground , state decription color , current state description color.
   
- * State Background Color : 
+ * ## State Background Color : 
       
     ### XML  
     * spb_stateBackgroundColor
@@ -18,7 +18,8 @@
 
    Example :
 
- `   _ _ _ _ _ _ _ _ _ _ _ _ _ _    
+ ` 
+   _ _ _ _ _ _ _ _ _ _ _ _ _ _    
    _ _ _ _ _ _ _ _ _ _ _ _ _ _
 
    StateProgressBar stateProgressBar = (StateProgressBar) findViewById(R.id.your_state_progress_bar_id);
