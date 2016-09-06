@@ -28,7 +28,7 @@
  ```
 
 
- * ## State Foreground Color : 
+  ## State Foreground Color : 
       
    ### XML  
     * spb_stateForegroundColor
@@ -57,7 +57,7 @@
 
 
 
- * ## State Number Background Color : 
+  ## State Number Background Color : 
       
     ###  XML  
     * spb_stateNumberBackgroundColor
@@ -82,7 +82,7 @@
    stateProgressBar.setStateNumberBackgroundColor(ContextCompat.getColor(this, android.R.color.background_dark));
   ```
 
- * ## State Number Foreground Color : 
+  ## State Number Foreground Color : 
       
   ### XML  
     * spb_stateNumberForegroundColor
@@ -109,7 +109,7 @@
   ```
 
 
- * ## State Description Color : 
+  ## State Description Color : 
       
    ### XML  
     * spb_stateDescriptionColor
@@ -134,7 +134,7 @@
    stateProgressBar.setStateDescriptionColor(ContextCompat.getColor(this, R.color.description_background_color));
   ```
 
- * ## Current State Description Color : 
+  ## Current State Description Color : 
       
    ### XML  
     * spb_currentStateDescriptionColor
