@@ -114,7 +114,7 @@
    ## State Description Color : 
       
    ### XML  
-    * spb_stateDescriptionColor
+   * spb_stateDescriptionColor
 
      Example :
   ```   
@@ -139,7 +139,7 @@
    ## Current State Description Color : 
       
    ### XML  
-    * spb_currentStateDescriptionColor
+   * spb_currentStateDescriptionColor
 
      Example :
    ```   
