@@ -17,10 +17,11 @@
    * setBackgroundColor(int)
 
    Example :
- `
+ ```
    _ _ _ _ _ _ _ _ _ _ _ _ _ _    
    _ _ _ _ _ _ _ _ _ _ _ _ _ _
 
    StateProgressBar stateProgressBar = (StateProgressBar) findViewById(R.id.your_state_progress_bar_id);
    stateProgressBar.setBackgroundColor(ContextCompat.getColor(this, android.R.color.darker_gray));
-`
+
+```
