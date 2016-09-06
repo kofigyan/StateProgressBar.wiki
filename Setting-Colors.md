@@ -1,9 +1,10 @@
   Set colors for state background , state foreground , state number background , state number foreground , state decription color , current state description color.
   
- ## State Background Color : 
+ 
+  ## State Background Color : 
       
-     ### XML  
-      * spb_stateBackgroundColor
+   ### XML  
+   * spb_stateBackgroundColor
 
      Example :
      
@@ -14,7 +15,7 @@
        app:spb_stateBackgroundColor="#BDBDBD"/>
      ```  
 
-    ### JAVA
+  ### JAVA
    * setBackgroundColor(int)
 
    Example :
@@ -31,7 +32,7 @@
   ## State Foreground Color : 
       
    ### XML  
-    * spb_stateForegroundColor
+   * spb_stateForegroundColor
 
      Example :
    ```  
