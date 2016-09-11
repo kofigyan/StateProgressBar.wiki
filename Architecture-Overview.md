@@ -1,0 +1,1 @@
+The diagram below represent the architecture overview of StateProgressBar.
