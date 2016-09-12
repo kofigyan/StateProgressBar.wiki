@@ -12,4 +12,4 @@
     XML Attribute: app:spb_stateForegroundColor 
     Related method : 
     [Link](https://github.com/kofigyan/StateProgressBar/wiki/Setting-Colors)
-    [[Link Text|https://github.com/kofigyan/StateProgressBar/wiki/Setting-Colors]]
+    [[Link Text|Setting Animation]]
