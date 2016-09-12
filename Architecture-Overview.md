@@ -31,7 +31,7 @@ Should be a color value. Possible forms are "#rgb", "#argb", "#rrggbb", or "#aar
 * Related method - _setStateNumberBackgroundColor(int)_   
 [Learn More](https://github.com/kofigyan/StateProgressBar/wiki/Setting-Colors)
 
-### 4. State Line Thickness  
+### 5. State Line Thickness  
 Must be a dimension value with preferrable unit of dp eg. 10dp
 
   
