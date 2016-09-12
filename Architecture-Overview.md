@@ -22,3 +22,11 @@ Must be a boolean value,either "true" or "false".
 * XML Attribute -  _app:spb_checkStateCompleted_   
 * Related method - _checkStateCompleted(boolean)_   
 [Learn More](https://github.com/kofigyan/StateProgressBar/wiki/Setting-Colors)
+
+### 4. State Number Background Color  
+Should be a color value. Possible forms are "#rgb", "#argb", "#rrggbb", or "#aarrggbb".
+  
+  
+* XML Attribute -  _app:spb_stateNumberBackgroundColor_   
+* Related method - _setStateNumberBackgroundColor(int)_   
+[Learn More](https://github.com/kofigyan/StateProgressBar/wiki/Setting-Colors)
