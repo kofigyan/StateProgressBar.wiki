@@ -1,4 +1,4 @@
-  Set colors for state background , state foreground , state number background , state number foreground , state decription color , current state description color.
+  You can check each completed state or check all states for all completed states.
   
  
   
