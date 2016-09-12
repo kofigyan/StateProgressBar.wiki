@@ -14,4 +14,4 @@ Should be a color value. Possible forms are "#rgb", "#argb", "#rrggbb", or "#aar
   
 * XML Attribute : app:spb_stateForegroundColor    
 * Related method => setForegroundColor(int) 
-  
+[Learn More](https://github.com/kofigyan/StateProgressBar/wiki/Setting-Colors)  
