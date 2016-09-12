@@ -62,3 +62,10 @@ For state description color, possible forms are "#rgb", "#argb", "#rrggbb", or "
 * Related method - _setStateDescriptionColor(int)_   
 [Learn More About State Description Color](https://github.com/kofigyan/StateProgressBar/wiki/Setting-Colors)  
 [Learn More About State Description Data](https://github.com/kofigyan/StateProgressBar/wiki/Setting-Description-Data)
+
+### 9. Current State Description  
+ Should be a color value. Possible forms are "#rgb", "#argb", "#rrggbb", or "#aarrggbb".  
+  
+ * XML Attribute - _spb_currentStateDescriptionColor_   
+ * Related method - _setCurrentStateDescriptionColor(int)_  
+ [Learn More](https://github.com/kofigyan/StateProgressBar/wiki/Setting-Colors)
