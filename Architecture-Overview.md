@@ -5,8 +5,8 @@
 ### 1. State Background Color  
  Should be a color value. Possible forms are "#rgb", "#argb", "#rrggbb", or "#aarrggbb".  
   
- XML Attribute : app:spb_stateBackgroundColor   
- Related method : setBackgroundColor(int)  
+ * XML Attribute : app:spb_stateBackgroundColor   
+ * Related method : setBackgroundColor(int)  
  [Learn More](https://github.com/kofigyan/StateProgressBar/wiki/Setting-Colors)
 
 ### 2. State Foreground Color  
