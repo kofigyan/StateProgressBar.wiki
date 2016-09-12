@@ -45,4 +45,4 @@ Must be one of the following constant values : one , two , three , four .
 
 * XML Attribute -  _app:spb_currentStateNumber_   
 * Related method - _setCurrentStateNumber(StateNumber)_   
-[Learn More](https://github.com/kofigyan/StateProgressBar/wiki/Setting-Dimensions)
+[Learn More](https://github.com/kofigyan/StateProgressBar/wiki/Setting-State-Number)
