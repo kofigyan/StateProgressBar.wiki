@@ -79,3 +79,11 @@ Must be a dimension value with preferrable unit of dp eg. 10dp
 * XML Attribute -  _spb_descriptionTopSpaceDecrementer_   
 * Related method - _setDescriptionTopSpaceDecrementer(float)_   
 [Learn More](https://github.com/kofigyan/StateProgressBar/wiki/State-Description-Top-Spacing)
+
+### 11. State Number Foreground Color  
+Should be a color value. Possible forms are "#rgb", "#argb", "#rrggbb", or "#aarrggbb".
+  
+  
+* XML Attribute -  _app:spb_stateNumberForegroundColor_   
+* Related method - _setStateNumberForegroundColor(int)_   
+[Learn More](https://github.com/kofigyan/StateProgressBar/wiki/Setting-Colors)
