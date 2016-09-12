@@ -53,3 +53,11 @@ Must be one of the following constant values : one , two , three , four .
 * XML Attribute -  _app:spb_maxStateNumber_   
 * Related method - _setMaxStateNumber(StateNumber)_   
 [Learn More](https://github.com/kofigyan/StateProgressBar/wiki/Setting-State-Number)
+
+### 8. State Description  
+Provide array of values to set state description data.
+For state description color, possible forms are "#rgb", "#argb", "#rrggbb", or "#aarrggbb".
+
+* XML Attribute -  _spb_stateDescriptionColor_   
+* Related method - _setStateDescriptionColor(int)_   
+[Learn More](https://github.com/kofigyan/StateProgressBar/wiki/Setting-Colors)
