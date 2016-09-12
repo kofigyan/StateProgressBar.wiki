@@ -39,3 +39,10 @@ Must be a dimension value with preferrable unit of dp eg. 10dp
 * XML Attribute -  _app:spb_stateLineThickness_   
 * Related method - _setStateLineThickness(float)_   
 [Learn More](https://github.com/kofigyan/StateProgressBar/wiki/Setting-Dimensions)
+
+### 6. Current State  
+Must be one of the following constant values : one , two , three , four .
+
+* XML Attribute -  _app:spb_currentStateNumber_   
+* Related method - _setCurrentStateNumber(StateNumber)_   
+[Learn More](https://github.com/kofigyan/StateProgressBar/wiki/Setting-Dimensions)
