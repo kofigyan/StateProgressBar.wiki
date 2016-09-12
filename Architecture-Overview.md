@@ -46,3 +46,10 @@ Must be one of the following constant values : one , two , three , four .
 * XML Attribute -  _app:spb_currentStateNumber_   
 * Related method - _setCurrentStateNumber(StateNumber)_   
 [Learn More](https://github.com/kofigyan/StateProgressBar/wiki/Setting-State-Number)
+
+### 7. Maximum State  
+Must be one of the following constant values : one , two , three , four .
+
+* XML Attribute -  _app:spb_maxStateNumber_   
+* Related method - _setMaxStateNumber(StateNumber)_   
+[Learn More](https://github.com/kofigyan/StateProgressBar/wiki/Setting-State-Number)
