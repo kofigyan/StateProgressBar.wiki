@@ -38,4 +38,4 @@ Must be a dimension value with preferrable unit of dp eg. 10dp
   
 * XML Attribute -  _app:spb_stateLineThickness_   
 * Related method - _setStateLineThickness(float)_   
-[Learn More](https://github.com/kofigyan/StateProgressBar/wiki/Setting-Colors)
+[Learn More](https://github.com/kofigyan/StateProgressBar/wiki/Setting-Dimensions)
