@@ -13,3 +13,4 @@
     Related method : 
     [Link](https://github.com/kofigyan/StateProgressBar/wiki/Setting-Colors)
     [[Link Text|Setting Animation]]
+    link:https://github.com/kofigyan/StateProgressBar/wiki/Setting-Colors[Link Text]
