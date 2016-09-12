@@ -30,3 +30,12 @@ Should be a color value. Possible forms are "#rgb", "#argb", "#rrggbb", or "#aar
 * XML Attribute -  _app:spb_stateNumberBackgroundColor_   
 * Related method - _setStateNumberBackgroundColor(int)_   
 [Learn More](https://github.com/kofigyan/StateProgressBar/wiki/Setting-Colors)
+
+### 4. State Line Thickness  
+Must be a dimension value with preferrable unit of dp eg. 10dp
+
+  
+  
+* XML Attribute -  _app:spb_stateLineThickness_   
+* Related method - _setStateLineThickness(float)_   
+[Learn More](https://github.com/kofigyan/StateProgressBar/wiki/Setting-Colors)
