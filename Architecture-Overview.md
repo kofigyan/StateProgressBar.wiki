@@ -69,3 +69,13 @@ For state description color, possible forms are "#rgb", "#argb", "#rrggbb", or "
  * XML Attribute - _spb_currentStateDescriptionColor_   
  * Related method - _setCurrentStateDescriptionColor(int)_  
  [Learn More](https://github.com/kofigyan/StateProgressBar/wiki/Setting-Colors)
+
+### 10. Description Top Space  
+Must be a dimension value with preferrable unit of dp eg. 10dp
+
+  
+* XML Attribute -  _spb_descriptionTopSpaceIncrementer_   
+* Related method - _setDescriptionTopSpaceIncrementer(float)_  
+* XML Attribute -  _spb_descriptionTopSpaceDecrementer_   
+* Related method - _setDescriptionTopSpaceDecrementer(float)_   
+[Learn More](https://github.com/kofigyan/StateProgressBar/wiki/Setting-Dimensions)
