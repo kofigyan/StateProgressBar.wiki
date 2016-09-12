@@ -17,7 +17,7 @@ Should be a color value. Possible forms are "#rgb", "#argb", "#rrggbb", or "#aar
 [Learn More](https://github.com/kofigyan/StateProgressBar/wiki/Setting-Colors)
 
 ### 3. Check State Completed  
-Check completed states . Must be a boolean value,either "true" or "false".  
+Must be a boolean value,either "true" or "false".  
   
 * XML Attribute -  _app:spb_checkStateCompleted_   
 * Related method - _checkStateCompleted(boolean)_   
