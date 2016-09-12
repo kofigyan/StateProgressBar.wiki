@@ -78,4 +78,4 @@ Must be a dimension value with preferrable unit of dp eg. 10dp
 * Related method - _setDescriptionTopSpaceIncrementer(float)_  
 * XML Attribute -  _spb_descriptionTopSpaceDecrementer_   
 * Related method - _setDescriptionTopSpaceDecrementer(float)_   
-[Learn More](https://github.com/kofigyan/StateProgressBar/wiki/Setting-Dimensions)
+[Learn More](https://github.com/kofigyan/StateProgressBar/wiki/State-Description-Top-Spacing)
