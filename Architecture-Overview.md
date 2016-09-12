@@ -15,3 +15,10 @@ Should be a color value. Possible forms are "#rgb", "#argb", "#rrggbb", or "#aar
 * XML Attribute -  _app:spb_stateForegroundColor_   
 * Related method - _setForegroundColor(int)_   
 [Learn More](https://github.com/kofigyan/StateProgressBar/wiki/Setting-Colors)
+
+### 3. Check State Completed  
+Check completed states . Must be a boolean value,either "true" or "false".  
+  
+* XML Attribute -  _app:spb_checkStateCompleted_   
+* Related method - _checkStateCompleted(boolean)_   
+[Learn More](https://github.com/kofigyan/StateProgressBar/wiki/Setting-Colors)
