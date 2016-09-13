@@ -16,7 +16,7 @@
        app:spb_stateBackgroundColor="#BDBDBD"/>
   ```  
 
-  ### JAVA
+### Related Method
    * setBackgroundColor(int)
 
    Example :
@@ -43,7 +43,7 @@
        app:spb_stateForegroundColor="#009688"/>  
    ```
 
-  ### JAVA
+  ### Related Method
    * setForegroundColor(int)
 
    Example :
@@ -72,7 +72,7 @@
        app:spb_stateNumberBackgroundColor="#808080"/>  
      ```
    
-   ### JAVA
+   ### Related Method
    * setStateNumberBackgroundColor(int)
 
    Example :
@@ -96,7 +96,7 @@
        android:layout_height="wrap_content"
        app:spb_stateNumberForegroundColor="#eeeeee"/>  
   ```
-   ### JAVA
+   ### Related Method
    * setStateNumberForegroundColor(int)
 
    Example :
@@ -123,7 +123,7 @@
        android:layout_height="wrap_content"
        app:spb_stateDescriptionColor="#808080"/>  
  ```
-  ### JAVA
+  ### Related Method
    * setStateDescriptionColor(int)
 
    Example :
@@ -148,7 +148,7 @@
        android:layout_height="wrap_content"
        app:spb_currentStateDescriptionColor="#009688"/>  
    ```
-   ### JAVA
+   ### Related Method
    * setCurrentStateDescriptionColor(int)
 
    Example :
