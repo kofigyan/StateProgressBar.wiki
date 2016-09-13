@@ -16,7 +16,7 @@
        app:spb_checkStateCompleted="true"/>
   ```  
 
-  ### Related Method
+### Related Method
    * checkStateCompleted(boolean)
 
    Example :
