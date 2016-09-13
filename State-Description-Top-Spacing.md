@@ -15,7 +15,7 @@ You can increase or decrease the space between the state description and the sta
        app:spb_descriptionTopSpaceIncrementer="2dp"/> 
   ```  
 
-### JAVA
+### Related Method
    * setDescriptionTopSpaceIncrementer(float)
 
    Example :
@@ -43,7 +43,7 @@ You can increase or decrease the space between the state description and the sta
        app:spb_descriptionTopSpaceDecrementer="2dp"/> 
   ```  
 
-### JAVA
+### Related Method
    * setDescriptionTopSpaceDecrementer(float)
 
    Example :
