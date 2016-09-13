@@ -2,3 +2,7 @@
  ![alt tag](https://raw.githubusercontent.com/kofigyan/StateProgressBar/master/screenshots/feature_graphic.png)
   
   Welcome to the StateProgressBar wiki!
+
+### Wiki Chapters
+
+* [Architecture Overview](https://github.com/kofigyan/StateProgressBar/wiki/Architecture-Overview) 
