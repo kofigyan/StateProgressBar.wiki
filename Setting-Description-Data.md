@@ -1,3 +1,5 @@
+This chapter covers the topic of setting data to StateProgressbar.
+
 ## XML
 
 ```
