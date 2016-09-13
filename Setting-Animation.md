@@ -15,7 +15,7 @@ You can set state line to animate from previous state to current state. Addition
        app:spb_animateToCurrentProgressState="true"/> 
   ```  
 
-### JAVA
+### RELATED METHOD
    * enableAnimationToCurrentState(boolean)
 
    Example :
