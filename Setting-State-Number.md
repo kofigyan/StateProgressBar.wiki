@@ -21,7 +21,7 @@ NB// Throws IllegalStateException if current state number > maximum state number
        app:spb_maxStateNumber="four"/> 
   ```  
 
-### JAVA
+### Related Method
    * setMaxStateNumber(StateNumber)
 
    Example :
@@ -49,7 +49,7 @@ NB// Throws IllegalStateException if current state number > maximum state number
        app:spb_currentStateNumber="one"/> 
   ```  
 
-### JAVA
+### Related Method
    * setCurrentStateNumber(StateNumber)
 
    Example :
