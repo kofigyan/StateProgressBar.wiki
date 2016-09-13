@@ -16,7 +16,7 @@
        app:spb_checkStateCompleted="true"/>
   ```  
 
-  ### JAVA
+  ### Related Method
    * checkStateCompleted(boolean)
 
    Example :
@@ -43,7 +43,7 @@
        app:spb_enableAllStatesCompleted="true"/>  
    ```
 
-  ### JAVA
+  ### Related Method
    * setAllStatesCompleted(boolean)
 
    Example :
