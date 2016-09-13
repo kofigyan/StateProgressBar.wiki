@@ -42,7 +42,7 @@ You can set state line to animate from previous state to current state. Addition
        app:spb_animationDuration="2000"/> 
   ```  
 
-### JAVA
+### Related Method
    * setAnimationDuration(int)
 
    Example :
@@ -69,7 +69,7 @@ You can set state line to animate from previous state to current state. Addition
        app:spb_animationStartDelay="2000"/> 
   ```  
 
-### JAVA
+### Related Method
    * setAnimationStartDelay(int)
 
    Example :
