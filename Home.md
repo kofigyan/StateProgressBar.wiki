@@ -13,7 +13,5 @@
 * [Setting Description Data](https://github.com/kofigyan/StateProgressBar/wiki/Setting-Description-Data)
 * [Setting Dimensions](https://github.com/kofigyan/StateProgressBar/wiki/Setting-Dimensions)
 * [Setting State Number](https://github.com/kofigyan/StateProgressBar/wiki/Setting-State-Number)
-* []()
-* []()
-* []()
-* []()
+* [State Description Top Spacing](https://github.com/kofigyan/StateProgressBar/wiki/State-Description-Top-Spacing)
+
