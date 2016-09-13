@@ -15,7 +15,7 @@ You can change the dimension of the state , state number , state line and state 
        app:spb_stateSize="40dp"/> 
   ```  
 
-### JAVA
+### Related Method
    * setStateSize(float)
 
    Example :
@@ -43,7 +43,7 @@ You can change the dimension of the state , state number , state line and state 
        app:spb_stateTextSize="15sp"/> 
   ```  
 
-### JAVA
+### Related Method
    * setStateNumberTextSize(float)
 
    Example :
@@ -70,7 +70,7 @@ You can change the dimension of the state , state number , state line and state 
        app:spb_stateLineThickness="10dp"/> 
   ```  
 
-### JAVA
+### Related Method
    * setStateLineThickness(float)
 
    Example :
@@ -98,7 +98,7 @@ You can change the dimension of the state , state number , state line and state 
        app:spb_stateDescriptionSize="20sp"/> 
   ```  
 
-### JAVA
+### Related Method
    * setStateDescriptionSize(float)
 
    Example :
