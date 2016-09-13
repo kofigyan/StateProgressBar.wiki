@@ -7,7 +7,7 @@
 
 * [Architecture Overview](https://github.com/kofigyan/StateProgressBar/wiki/Architecture-Overview) 
 * [Getting Started](https://github.com/kofigyan/StateProgressBar/wiki/Getting-Started)
-* []()
+* [Setting Animation](https://github.com/kofigyan/StateProgressBar/wiki/Setting-Animation)
 * []()
 * []()
 * []()
