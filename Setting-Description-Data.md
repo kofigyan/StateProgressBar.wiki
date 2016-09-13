@@ -1,4 +1,4 @@
-This chapter covers the topic of setting data to StateProgressbar.
+This chapter covers the topic of setting description data to StateProgressbar.
 
 ## XML
 
