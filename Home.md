@@ -11,7 +11,7 @@
 * [Setting Check State](https://github.com/kofigyan/StateProgressBar/wiki/Setting-Check-State)
 * [Setting Colors](https://github.com/kofigyan/StateProgressBar/wiki/Setting-Colors)
 * [Setting Description Data](https://github.com/kofigyan/StateProgressBar/wiki/Setting-Description-Data)
-* [Setting Dimension](https://github.com/kofigyan/StateProgressBar/wiki/Setting-Dimension)
+* [Setting Dimensions](https://github.com/kofigyan/StateProgressBar/wiki/Setting-Dimensions)
 * []()
 * []()
 * []()
